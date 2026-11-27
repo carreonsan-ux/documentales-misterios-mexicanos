@@ -149,7 +149,7 @@ Si se produce una narración final, mide su duración y genera timecodes/visual 
 
 ## Formato de respuesta por defecto
 
-Usa `templates/EXPEDIENTE_DEL_CASO.md` y `templates/PAQUETE_DE_EPISODIO.md` como esquemas. En una petición inicial amplia, procede así:
+Usa `EXPEDIENTE_DEL_CASO.md` y `PAQUETE_DE_EPISODIO.md` como esquemas. En una petición inicial amplia, procede así:
 
 1. propone o identifica el caso;
 2. completa investigación y expediente;
