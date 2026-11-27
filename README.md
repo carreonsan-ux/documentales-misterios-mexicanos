@@ -24,8 +24,8 @@ El sistema busca mejorar la claridad, la retención y el atractivo del empaque e
 | Archivo | Uso |
 |---|---|
 | `SYSTEM_PROMPT.md` | Instrucciones autónomas para el agente de investigación y producción. |
-| `templates/EXPEDIENTE_DEL_CASO.md` | Plantilla de fuentes, afirmaciones, versiones y licencias. |
-| `templates/PAQUETE_DE_EPISODIO.md` | Entrega de guion, capítulos, storyboard y materiales de publicación. |
+| `EXPEDIENTE_DEL_CASO.md` | Plantilla de fuentes, afirmaciones, versiones y licencias. |
+| `PAQUETE_DE_EPISODIO.md` | Entrega de guion, capítulos, storyboard y materiales de publicación. |
 | `LICENSE` | Licencia de los materiales originales de este repositorio. |
 
 ## Uso rápido
